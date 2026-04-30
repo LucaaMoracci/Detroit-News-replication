@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detroit News - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+    <aside class="sidenav" id="sidenav" aria-label="Side navigation section">
+        <div class="sidenavFirstRow">
+            <div class="logoContainer">
+                <a href="#" class="logo_sidenav">The Detroit News</a>
+            </div>
+
+            <button class="closeButton" aria-label="Close side navigation">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+        </div>
+
+        <div class="sidenavSearchContainer">
+            <form class="searchBox" role="search">
+                <input type="text" placeholder="What do you want to find?" class="searchBar"
+                    aria-label="What do you want to find?">
+                <button type="submit" class="searchButton" aria-label="Click here to search">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                </button>
+            </form>
+        </div>
+
+        <nav class="sidenavMenu" aria-label="Main side menu">
+            <ul class="menuList">
+
+                <li class="menuItem">
+                    <div class="navDropdown">
+                        <a href="#" class="menuLink">News</a>
+                        <span class="arrow" role="button" tabindex="0" aria-label="Expand News Dropdown">
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </span>
+                    </div>
+                    <div class="dropdownContent">
+                        <a href="#">Local News</a>
+                        <a href="#">National News</a>
+                        <a href="#">Politics</a>
+                        <a href="#">Education</a>
+                    </div>
+                </li>
+
+                <li class="menuItem">
+                    <div class="navDropdown">
+                        <a href="#" class="menuLink">Sports</a>
+                        <span class="arrow" role="button" tabindex="0" aria-label="Expand Sports Dropdown">
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </span>
+                    </div>
+                    <div class="dropdownContent">
+                        <a href="#">Lions</a>
+                        <a href="#">Tigers</a>
+                        <a href="#">Pistons</a>
+                        <a href="#">Red Wings</a>
+                    </div>
+                </li>
+
+                <li class="menuItem">
+                    <div class="navDropdown">
+                        <a href="#" class="menuLink">Business</a>
+                        <span class="arrow" role="button" tabindex="0" aria-label="Expand Business Dropdown">
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </span>
+                    </div>
+                    <div class="dropdownContent">
+                        <a href="#">Business</a>
+                        <a href="#">Real Estate</a>
+                        <a href="#">Technology</a>
+                        <a href="#">Economy</a>
+                    </div>
+                </li>
+
+                <li class="menuItem">
+                    <div class="navDropdown">
+                        <a href="#" class="menuLink">Autos</a>
+                        <span class="arrow" role="button" tabindex="0" aria-label="Expand Autos Dropdown">
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </span>
+                    </div>
+                    <div class="dropdownContent">
+                        <a href="#">Ford</a>
+                        <a href="#">General Motors</a>
+                        <a href="#">Stellantis</a>
+                        <a href="#">Auto Shows</a>
+                    </div>
+                </li>
+
+                <li class="menuItem">
+                    <div class="navDropdown">
+                        <a href="#" class="menuLink">Life + Home</a>
+                        <span class="arrow" role="button" tabindex="0" aria-label="Expand Life and Home Dropdown">
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </span>
+                    </div>
+                    <div class="dropdownContent">
+                        <a href="#">Style</a>
+                        <a href="#">Travel</a>
+                        <a href="#">Food & Dining</a>
+                        <a href="#">Home & Garden</a>
+                    </div>
+                </li>
+
+                <li class="menuItem">
+                    <div class="navDropdown">
+                        <a href="#" class="menuLink">Entertainment</a>
+                        <span class="arrow" role="button" tabindex="0" aria-label="Expand Entertainment Dropdown">
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </span>
+                    </div>
+                    <div class="dropdownContent">
+                        <a href="#">Movies</a>
+                        <a href="#">Music</a>
+                        <a href="#">Television</a>
+                        <a href="#">Arts</a>
+                    </div>
+                </li>
+
+                <li class="menuItem">
+                    <div class="navDropdown">
+                        <a href="#" class="menuLink">Opinion</a>
+                        <span class="arrow" role="button" tabindex="0" aria-label="Expand Opinion Dropdown">
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </span>
+                    </div>
+                    <div class="dropdownContent">
+                        <a href="#">Editorials</a>
+                        <a href="#">Letters</a>
+                        <a href="#">Columnists</a>
+                    </div>
+                </li>
+
+                <li class="menuItem">
+                    <a href="#" class="menuLink">Obituaries</a>
+                </li>
+
+                <li class="menuItem">
+                    <a href="#" class="menuLink">Advertise</a>
+                </li>
+
+                <li class="menuItem">
+                    <a href="#" class="menuLink">Scores</a>
+                </li>
+
+                <li class="menuItem">
+                    <a href="#" class="menuLink">eNewspaper</a>
+                </li>
+
+                <li class="menuItem">
+                    <a href="#" class="menuLink">Crosswords</a>
+                </li>
+
+                <li class="menuItem">
+                    <a href="#" class="menuLink">Newsletters</a>
+                </li>
+
+                <li class="menuItem">
+                    <div class="navDropdown">
+                        <a href="#" class="menuLink">Podcasts</a>
+                        <span class="arrow" role="button" tabindex="0" aria-label="Expand Podcasts Dropdown">
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </span>
+                    </div>
+                    <div class="dropdownContent">
+                        <a href="#">Daily News</a>
+                        <a href="#">Sports Talk</a>
+                        <a href="#">True Crime</a>
+                    </div>
+                </li>
+
+                <li class="menuItem">
+                    <a href="#" class="menuLink">For Subscribers</a>
+                </li>
+
+                <li class="menuItem">
+                    <a href="#" class="menuLink">Corrections</a>
+                </li>
+
+                <li class="menuItem">
+                    <a href="#" class="menuLink">Contributor Content</a>
+                </li>
+
+                <li class="menuItem">
+                    <a href="#" class="menuLink">Celebrate Michigan</a>
+                </li>
+            </ul>
+
+            <div class="sidenavRecentStories">
+                <h1 class="recentStories">MOST RECENT STORIES</h1>
+                <article class="menuArticle">
+                    <a href="#" class="menuTitle">Autos</a>
+                    <a href="#" class="menuText">Voting administrators, not city overall, subpoenaed prior to
+                        Oakland
+                        counts</a>
+                </article>
+                <article class="menuArticle">
+                    <a href="#" class="menuTitle">Politics</a>
+                    <a href="#" class="menuText">New legislation proposed to address city infrastructure updates</a>
+                </article>
+                <article class="menuArticle">
+                    <a href="#" class="menuTitle">Sports</a>
+                    <a href="#" class="menuText">Local team advances to the championship finals after a stunning
+                        victory</a>
+                </article>
+            </div>
+        </nav>
+    </aside>
+
+    <header>
+
+        <div class="topContainer">
+            <button class="sideNavigation" aria-label="Open side navigation">
+                <i class="fa fa-bars"></i>
+            </button>
+            <div class="logoContainer">
+                <a href="#" class="logo">The Detroit News</a>
+            </div>
+            <nav class="headerButtonsContainer">
+                <a class="headerLink" href="#">Home</a>
+                <a class="headerLink" href="#">News</a>
+                <a class="headerLink" href="#">Sports</a>
+                <a class="headerLink" href="#">Business</a>
+                <a class="headerLink" href="#">Autos</a>
+                <a class="headerLink" href="#">Life + Home</a>
+                <a class="headerLink" href="#">Enternaiment</a>
+                <a class="headerLink" href="#">Opinion</a>
+                <a class="headerLink" href="#">Obituaries</a>
+                <a class="headerLink" href="#">Advertise</a>
+                <a class="headerLink" href="#">Scores</a>
+                <a class="headerLink" href="#">eNewspaper</a>
+                <a class="headerLink" href="#">Crosswords</a>
+                <a class="headerLink" href="#">Newsletters</a>
+                <a class="headerLink" href="#">Podcasts</a>
+                <a class="headerLink" href="#">For Subscribers</a>
+                <a class="headerLink" href="#">Corrections</a>
+            </nav>
+        </div>
+
+    </header>
+
+    <main id="mainContent">
+
+        <div class="topNewsContainer">
+            <section class="topNews" aria-label="Featured News">
+
+                <div class="mainArticleContainer">
+                    <article class="bigArticle">
+                        <a href="#">
+                            <img src="https://placehold.co/425x240?text=news" alt="Main story image">
+                            <h1 class="title">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod
+                            </h1>
+                            <p class="description">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
+                                nisi
+                                ut
+                                aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit.</p>
+                        </a>
+                    </article>
+
+                    <div class="sideArticles">
+                        <article class="medArticle">
+                            <a href="#">
+                                <img src="https://placehold.co/400x250?text=news" alt="Secondary story image">
+                                <h2 class="title">Excepteur sint occaecat cupidatat non proident sunt in culpa</h2>
+                            </a>
+                        </article>
+                        <article class="medArticle">
+                            <a href="#">
+                                <img src="https://placehold.co/400x250?text=news" alt="Secondary story image">
+                                <h2 class="title">Nemo enim ipsam voluptatem quia voluptas sit aspernatur</h2>
+                            </a>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="textArticles">
+                    <article class="smallArticle">
+                        <a href="#">
+                            <h2 class="title">Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet</h2>
+                            <div class="metaInfo">
+                                <span class="category">Politics</span> <span aria-hidden="true">|</span> <time>2 hours
+                                    ago</time>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="smallArticle">
+                        <a href="#">
+                            <h2 class="title">Ut enim ad minima veniam, quis nostrum exercitationem ullam</h2>
+                            <div class="metaInfo">
+                                <span class="category">Business</span> <span aria-hidden="true">|</span> <time>4 hours
+                                    ago</time>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="smallArticle">
+                        <a href="#">
+                            <h2 class="title">Quis autem vel eum iure reprehenderit qui in ea voluptate velit</h2>
+                            <div class="metaInfo">
+                                <span class="category">Sports</span> <span aria-hidden="true">|</span> <time>5 hours
+                                    ago</time>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="smallArticle">
+                        <a href="#">
+                            <h2 class="title">Etiam quis erat velit. Phasellus tincidunt, ipsum vel vestibulum iaculis,
+                                libero dui.</h2>
+                            <div class="metaInfo">
+                                <span class="category">Nation</span> <span aria-hidden="true">|</span> <time>5 hours
+                                    ago</time>
+                            </div>
+                        </a>
+                    </article>
+                </div>
+            </section>
+        </div>
+
+        <div class="contentWrapper">
+
+            <aside class="leftAd" aria-label="Sidebar Advertisement">
+                <div class="adBox">
+                    <img src="https://placehold.co/300x600/FFFFFF/e1e1e1?text=advertisement" alt="Sponsor content">
+                </div>
+            </aside>
+
+            <div class="mainFeed">
+
+                <div class="primary">
+                    <section class="recentNews" aria-label="Latest News">
+
+                        <article class="newsRow">
+                            <div class="rowText">
+                                <h2 class="title"><a href="#">Pellentesque habitant morbi tristique senectus et netus et
+                                        malesuada</a></h2>
+                                <div class="metaInfo">
+                                    <span class="category">Michigan</span> <span aria-hidden="true">|</span> <time>52
+                                        minutes ago</time>
+                                </div>
+                            </div>
+                            <a href="#" class="rowImg" tabindex="-1" aria-hidden="true"
+                                aria-label="Click to read the article">
+                                <img src="https://placehold.co/200x130?text=news" alt="">
+                            </a>
+                        </article>
+
+                        <article class="newsRow">
+                            <div class="rowText">
+                                <h2 class="title"><a href="#">Fames ac turpis egestas sed tempus urna et pharetra</a>
+                                </h2>
+                                <div class="metaInfo">
+                                    <span class="category">Lions</span> <span aria-hidden="true">|</span> <time>1 hour
+                                        ago</time>
+                                </div>
+                            </div>
+                            <a href="#" class="rowImg" tabindex="-1" aria-hidden="true"
+                                aria-label="Click to read the article">
+                                <img src="https://placehold.co/200x130?text=news" alt="">
+                            </a>
+                        </article>
+
+                        <article class="newsRow">
+                            <div class="rowText">
+                                <h2 class="title"><a href="#">Pharetra sit amet aliquam id diam maecenas ultricies mi
+                                        eget</a></h2>
+                                <div class="metaInfo">
+                                    <span class="category">Movies</span> <span aria-hidden="true">|</span> <time>4 hours
+                                        ago</time>
+                                </div>
+                            </div>
+                            <a href="#" class="rowImg" tabindex="-1" aria-hidden="true"
+                                aria-label="Click to read the article">
+                                <img src="https://placehold.co/200x130?text=news" alt="">
+                            </a>
+                        </article>
+
+                        <article class="newsRow">
+                            <div class="rowText">
+                                <h2 class="title"><a href="#">Sed adipiscing diam donec adipiscing tristique risus nec
+                                        feugiat in</a></h2>
+                                <div class="metaInfo">
+                                    <span class="category">Nation</span> <span aria-hidden="true">|</span> <time>6 hours
+                                        ago</time>
+                                </div>
+                            </div>
+                            <a href="#" class="rowImg" tabindex="-1" aria-hidden="true"
+                                aria-label="Click to read the article">
+                                <img src="https://placehold.co/200x130?text=news" alt="">
+                            </a>
+                        </article>
+
+                        <article class="newsRow">
+                            <div class="rowText">
+                                <h2 class="title"><a href="#">Fermentum leo vel orci porta non pulvinar neque laoreet
+                                        suspendisse</a></h2>
+                                <div class="metaInfo">
+                                    <span class="category">Autos</span> <span aria-hidden="true">|</span> <time>13 hours
+                                        ago</time>
+                                </div>
+                            </div>
+                            <a href="#" class="rowImg" tabindex="-1" aria-hidden="true"
+                                aria-label="Click to read the article">
+                                <img src="https://placehold.co/200x130?text=news" alt="">
+                            </a>
+                        </article>
+
+                        <article class="newsRow">
+                            <div class="rowText">
+                                <h2 class="title"><a href="#">Nisi est sit amet facilisis magna etiam tempor orci eu</a>
+                                </h2>
+                                <div class="metaInfo">
+                                    <span class="category">Wayne County</span> <span aria-hidden="true">|</span>
+                                    <time>17
+                                        hours ago</time>
+                                </div>
+                            </div>
+                            <a href="#" class="rowImg" tabindex="-1" aria-hidden="true"
+                                aria-label="Click to read the article">
+                                <img src="https://placehold.co/200x130?text=news" alt="">
+                            </a>
+                        </article>
+
+                        <article class="newsRow">
+                            <div class="rowText">
+                                <h2 class="title"><a href="#">Lobortis mattis aliquam faucibus purus in massa tempor nec
+                                        feugiat</a></h2>
+                                <div class="metaInfo">
+                                    <span class="category">Politics</span> <span aria-hidden="true">|</span> <time>1 day
+                                        ago</time>
+                                </div>
+                            </div>
+                            <a href="#" class="rowImg" tabindex="-1" aria-hidden="true"
+                                aria-label="Click to read the article">
+                                <img src="https://placehold.co/200x130?text=news" alt="">
+                            </a>
+                        </article>
+
+                        <article class="newsRow">
+                            <div class="rowText">
+                                <h2 class="title"><a href="#">Odio ut sem nulla pharetra diam sit amet nisl suscipit</a>
+                                </h2>
+                                <div class="metaInfo">
+                                    <span class="category">Music</span> <span aria-hidden="true">|</span> <time>1 day
+                                        ago</time>
+                                </div>
+                            </div>
+                            <a href="#" class="rowImg" tabindex="-1" aria-hidden="true"
+                                aria-label="Click to read the article">
+                                <img src="https://placehold.co/200x130?text=news" alt="">
+                            </a>
+                        </article>
+                    </section>
+
+                    <section class="videoSection" aria-labelledby="videoTitle">
+                        <div class="sectionHeader">
+                            <a href="#" class="titleLink">
+                                <h2 id="videoTitle">
+                                    <span class="redLine" aria-hidden="true"></span>
+                                    Most Recent Videos
+                                </h2>
+                                <span class="mainArrow" role="button" tabindex="0" aria-label="Open most recent videos">
+                                    <i class="fa-solid fa-chevron-right arrow-icon" aria-hidden="true"></i>
+                                </span>
+                            </a>
+                        </div>
+
+                        <div class="mediaGrid">
+                            <article class="mainVideo">
+                                <a href="#" class="mainVideoLink" aria-label="Watch video: Consectetur adipiscing elit">
+                                    <div class="imageWrapper">
+                                        <img src="https://placehold.co/800x450?text=news" alt="Video cover">
+                                    </div>
+                                    <div class="videoInfo">
+                                        <div class="videoButton" aria-hidden="true">
+                                            <i class="fa-solid fa-play play-icon"></i>
+                                            <span class="play-text">Play | 0:55</span>
+                                        </div>
+                                        <h3 class="title">Dolor sit amet consectetur adipiscing elit sed do eiusmod
+                                            tempor
+                                            incididunt</h3>
+                                        <div class="metaInfo">
+                                            <span class="category">Video</span> <span aria-hidden="true">|</span>
+                                            <time>2
+                                                hours
+                                                ago</time>
+                                        </div>
+                                    </div>
+                                </a>
+                            </article>
+
+                            <div class="smallVideos">
+                                <article class="videoThumb">
+                                    <a href="#">
+                                        <div class="imageWrapper">
+                                            <img src="https://placehold.co/250x150?text=news" alt="Video thumbnail 1">
+                                            <div class="videoButton" aria-hidden="true"><i
+                                                    class="fa-solid fa-play play-icon"></i>
+                                            </div>
+                                        </div>
+                                        <div class="thumbInfo">
+                                            <h4 class="title">Quisque accumsan quam at molestie</h4>
+                                        </div>
+                                    </a>
+                                </article>
+                                <article class="videoThumb">
+                                    <a href="#">
+                                        <div class="imageWrapper">
+                                            <img src="https://placehold.co/250x150?text=news" alt="Video thumbnail 2">
+                                            <div class="videoButton" aria-hidden="true"><i
+                                                    class="fa-solid fa-play play-icon"></i>
+                                            </div>
+                                        </div>
+                                        <div class="thumbInfo">
+                                            <h4 class="title">Nunc turpis lorem tincidunt elementum placerat</h4>
+                                        </div>
+                                    </a>
+                                </article>
+                                <article class="videoThumb">
+                                    <a href="#">
+                                        <div class="imageWrapper">
+                                            <img src="https://placehold.co/250x150?text=news" alt="Video thumbnail 3">
+                                            <div class="videoButton" aria-hidden="true"><i
+                                                    class="fa-solid fa-play play-icon"></i>
+                                            </div>
+                                        </div>
+                                        <div class="thumbInfo">
+                                            <h4 class="title">Pellentesque tortor sapien auctor ut libero</h4>
+                                        </div>
+                                    </a>
+                                </article>
+                            </div>
+                        </div>
+                        <div class="showMoreWrapper">
+                            <a href="#" class="showMore">Show more Most Recent Videos ▾</a>
+                        </div>
+                    </section>
+
+                    <section class="gallerySection" aria-labelledby="galleryTitle">
+                        <div class="sectionHeader">
+                            <a href="#" class="titleLink">
+                                <h2 id="galleryTitle">
+                                    <span class="redLine" aria-hidden="true"></span>
+                                    Most Recent Galleries
+                                </h2>
+                                <span class="mainArrow" role="button" tabindex="0"
+                                    aria-label="Open most recent galleries">
+                                    <i class="fa-solid fa-chevron-right arrow-icon" aria-hidden="true"></i>
+                                </span>
+                            </a>
+                        </div>
+
+                        <div class="mediaGrid">
+                            <article class="mainGallery">
+                                <a href="#" class="mainGalleryLink"
+                                    aria-label="View gallery: Suspendisse ultrices gravida">
+                                    <div class="imageWrapper">
+                                        <img src="https://placehold.co/800x450?text=news" alt="Gallery cover">
+                                    </div>
+                                    <div class="galleryInfo">
+                                        <div class="cameraButton" aria-hidden="true">
+                                            <i class="fa-solid fa-camera camera-icon"></i>
+                                            <span class="gallery-text">View-Gallery</span>
+                                        </div>
+                                        <h3 class="title">Risus commodo viverra maecenas accumsan lacus vel facilisis
+                                        </h3>
+                                        <div class="metaInfo">
+                                            <span class="category">Photo</span> <span aria-hidden="true">|</span>
+                                            <time>5
+                                                hours
+                                                ago</time>
+                                        </div>
+                                    </div>
+                                </a>
+                            </article>
+
+                            <div class="smallGalleries">
+                                <article class="galleryThumb">
+                                    <a href="#">
+                                        <div class="imageWrapper">
+                                            <img src="https://placehold.co/250x150?text=news" alt="Gallery thumbnail 1">
+                                            <div class="cameraButton" aria-hidden="true"><i
+                                                    class="fa-solid fa-camera camera-icon"></i></div>
+                                        </div>
+                                        <div class="thumbInfo">
+                                            <h4 class="title">Class aptent taciti sociosqu ad litora </h4>
+                                        </div>
+                                    </a>
+                                </article>
+                                <article class="galleryThumb">
+                                    <a href="#">
+                                        <div class="imageWrapper">
+                                            <img src="https://placehold.co/250x150?text=news" alt="Gallery thumbnail 2">
+                                            <div class="cameraButton" aria-hidden="true"><i
+                                                    class="fa-solid fa-camera camera-icon"></i></div>
+                                        </div>
+                                        <div class="thumbInfo">
+                                            <h4 class="title">Aliquam erat volutpat. Integer ornare lorem vitae
+                                            </h4>
+                                        </div>
+                                    </a>
+                                </article>
+                                <article class="galleryThumb">
+                                    <a href="#">
+                                        <div class="imageWrapper">
+                                            <img src="https://placehold.co/250x150?text=news" alt="Gallery thumbnail 3">
+                                            <div class="cameraButton" aria-hidden="true"><i
+                                                    class="fa-solid fa-camera camera-icon"></i></div>
+                                        </div>
+                                        <div class="thumbInfo">
+                                            <h4 class="title">Suspendisse pharetra augue a urna</h4>
+                                        </div>
+                                    </a>
+                                </article>
+                            </div>
+                        </div>
+                        <div class="showMoreWrapper">
+                            <a href="#" class="showMore">Show more Most Recent Galleries ▾</a>
+                        </div>
+                    </section>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="mainFooter">
+        <div class="footerContainer">
+
+            <nav class="footerNav" aria-label="Footer links">
+                <ul class="linkList">
+                    <li><a href="#">Help</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Site Map</a></li>
+                    <li><a href="#">Responsible Disclosure</a></li>
+                    <li>
+                        <a href="#" class="privacyLink">
+                            <img src="https://placehold.co/20x10?text=✓" alt="" aria-hidden="true">
+                            Your Privacy Choices
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="socialSection">
+                <nav class="socialNav" aria-label="Social media">
+                    <a href="#" aria-label="Follow us on Facebook">
+                        <i class="fa-brands fa-facebook-f social-logo" aria-hidden="true"></i>
+                    </a>
+                    <a href="#" aria-label="Follow us on Twitter">
+                        <i class="fa-brands fa-x-twitter social-logo" aria-hidden="true"></i>
+                    </a>
+                    <a href="#" aria-label="Follow us on Instagram">
+                        <i class="fa-brands fa-instagram social-logo" aria-hidden="true"></i>
+                    </a>
+                    <a href="#" aria-label="Follow us on Pinterest">
+                        <i class="fa-brands fa-pinterest-p social-logo" aria-hidden="true"></i>
+                    </a>
+                </nav>
+            </div>
+
+            <div class="copyrightBox">
+                <p class="copyText">
+                    © 2026 The Lorem Ipsum, a Digital First Media Newspaper.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
